@@ -1,4 +1,4 @@
-This is the repository to the official KingSize drinking app.
+# This is the repository to the official KingSize drinking app.
 
 The Core features will include:
 -Creating your own cards and sharing them
